@@ -1,0 +1,10 @@
+{
+  "schema_keys": [
+    "total",
+    "lines"
+  ],
+  "example_keys": [
+    "total",
+    "lines"
+  ]
+}
